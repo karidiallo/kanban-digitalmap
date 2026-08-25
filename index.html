@@ -1,0 +1,1507 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DigitalMap — Command Center</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FBF8F2;
+    --paper-2:#F2EBDC;
+    --paper-3:#EAE0C8;
+    --ink:#1E1A16;
+    --ink-dim:#6E6459;
+    --ink-faint:#A69C89;
+    --wine:#8F1E3B;
+    --wine-bright:#B62E52;
+    --wine-bg:#F7E7E1;
+    --gold:#A8701F;
+    --gold-bright:#C98A3D;
+    --gold-bg:#F8ECD6;
+    --sage:#4B7857;
+    --sage-bg:#E7EDDC;
+    --line:rgba(30,26,22,0.13);
+    --line-soft:rgba(30,26,22,0.07);
+    --font-display:'Unbounded',sans-serif;
+    --font-body:'Inter',sans-serif;
+    --font-mono:'JetBrains Mono',monospace;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:14px;
+    -webkit-font-smoothing:antialiased;
+    display:flex;
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--wine-bright);color:#fff;}
+  a{color:inherit;}
+
+  /* ---------- SIDEBAR ---------- */
+  .sidebar{
+    width:230px;
+    flex-shrink:0;
+    background:var(--paper-2);
+    border-right:1px solid var(--line);
+    display:flex;
+    flex-direction:column;
+    padding:20px 14px;
+    position:sticky;
+    top:0;
+    height:100vh;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    padding:2px 8px 20px 8px;
+    border-bottom:1px solid var(--line);
+    margin-bottom:16px;
+  }
+  .brand-mark{
+    width:32px;height:32px;flex-shrink:0;
+    background:linear-gradient(135deg,var(--wine) 0%,var(--wine-bright) 100%);
+    border-radius:9px;
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-family:var(--font-display);font-weight:800;font-size:13px;
+  }
+  .brand-text{display:flex;flex-direction:column;line-height:1.1;}
+  .brand-text b{font-family:var(--font-display);font-size:14.5px;letter-spacing:-0.01em;font-weight:700;}
+  .brand-text b em{color:var(--wine-bright);font-style:normal;}
+  .brand-text span{font-family:var(--font-mono);font-size:9.5px;color:var(--ink-faint);letter-spacing:.5px;}
+
+  .nav-group{margin-bottom:18px;}
+  .nav-label{
+    font-family:var(--font-mono);
+    font-size:9.5px;
+    letter-spacing:1.2px;
+    color:var(--ink-faint);
+    padding:0 10px 6px 10px;
+    text-transform:uppercase;
+  }
+  .nav-item{
+    display:flex;align-items:center;gap:10px;
+    padding:8px 10px;
+    border-radius:8px;
+    cursor:pointer;
+    color:var(--ink-dim);
+    font-size:13.5px;
+    font-weight:500;
+    margin-bottom:1px;
+    transition:background .12s, color .12s;
+    position:relative;
+  }
+  .nav-item:hover{background:var(--paper-3);color:var(--ink);}
+  .nav-item.active{background:var(--paper);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);}
+  .nav-item.active::before{
+    content:"";position:absolute;left:-14px;top:50%;transform:translateY(-50%);
+    width:3px;height:16px;border-radius:2px;background:var(--wine-bright);
+  }
+  .nav-item .ic{width:16px;text-align:center;font-size:14px;flex-shrink:0;opacity:.9;}
+  .nav-item .count{
+    margin-left:auto;font-family:var(--font-mono);font-size:10.5px;color:var(--ink-faint);
+    background:var(--paper);border:1px solid var(--line);padding:1px 6px;border-radius:20px;
+  }
+  .nav-item.disabled{opacity:.4;cursor:not-allowed;}
+  .nav-item.disabled:hover{background:transparent;color:var(--ink-dim);}
+
+  .sidebar-foot{
+    margin-top:auto;
+    padding:10px 10px 2px 10px;
+    font-family:var(--font-mono);
+    font-size:9.5px;
+    color:var(--ink-faint);
+  }
+
+  /* ---------- MAIN ---------- */
+  .main{flex:1;min-width:0;display:flex;flex-direction:column;}
+  .topbar{
+    padding:18px 32px 14px 32px;
+    border-bottom:1px solid var(--line);
+    display:flex;align-items:center;justify-content:space-between;
+    flex-wrap:wrap;gap:10px;
+    background:var(--paper);
+  }
+  .topbar h1{
+    font-family:var(--font-display);font-size:20px;margin:0;font-weight:700;letter-spacing:-0.01em;
+  }
+  .topbar .sub{color:var(--ink-faint);font-size:12.5px;margin-top:3px;font-family:var(--font-mono);}
+  .topbar-actions{display:flex;gap:8px;}
+  .btn{
+    font-family:var(--font-body);font-weight:600;font-size:12.5px;
+    padding:8px 14px;border-radius:8px;border:1px solid var(--line);
+    background:var(--paper-2);color:var(--ink);cursor:pointer;
+    transition:border-color .12s, background .12s;
+  }
+  .btn:hover{border-color:var(--ink-faint);}
+  .btn-primary{background:var(--wine-bright);color:#fff;border-color:var(--wine-bright);}
+  .btn-primary:hover{background:var(--wine);border-color:var(--wine);}
+  .btn-ghost{background:transparent;border-color:transparent;color:var(--ink-dim);}
+  .btn-ghost:hover{color:var(--ink);background:var(--paper-2);}
+  .btn-sm{padding:5px 10px;font-size:11.5px;}
+
+  .content{padding:22px 32px 60px 32px;}
+  .view{display:none;}
+  .view.active{display:block;}
+
+  /* ---------- HUD ---------- */
+  .hud{
+    display:grid;grid-template-columns:repeat(6,1fr);gap:1px;
+    background:var(--line);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;margin-bottom:26px;
+  }
+  .hud-item{background:var(--paper-2);padding:14px 16px;}
+  .hud-item .label{font-family:var(--font-mono);font-size:9.5px;color:var(--ink-faint);letter-spacing:.8px;text-transform:uppercase;margin-bottom:6px;}
+  .hud-item .value{font-family:var(--font-display);font-size:19px;font-weight:700;}
+  .hud-item.warn .value{color:var(--gold);}
+  .hud-item.bad .value{color:var(--wine-bright);}
+  .hud-item.good .value{color:var(--sage);}
+  @media(max-width:980px){.hud{grid-template-columns:repeat(3,1fr);}}
+
+  /* ---------- SECTIONS ---------- */
+  .section{margin-bottom:30px;}
+  .section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;}
+  .section-title{
+    display:flex;align-items:center;gap:8px;
+    font-family:var(--font-display);font-size:14.5px;font-weight:700;letter-spacing:-0.01em;
+  }
+  .section-title .dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;}
+  .section-meta{font-family:var(--font-mono);font-size:11px;color:var(--ink-faint);}
+  .section-meta.alert{color:var(--wine-bright);}
+
+  .board-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:980px){.board-cols{grid-template-columns:1fr;}}
+
+  /* ---------- TASK CARD ---------- */
+  .task{
+    background:var(--paper-2);border:1px solid var(--line);border-radius:10px;
+    padding:12px 13px;margin-bottom:8px;cursor:pointer;
+    transition:border-color .12s;
+    display:flex;gap:10px;align-items:flex-start;
+  }
+  .task:hover{border-color:var(--ink-faint);background:var(--paper);}
+  .task-check{
+    width:18px;height:18px;border-radius:5px;border:1.5px solid var(--ink-faint);
+    flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center;
+    font-size:11px;color:transparent;transition:.12s;background:var(--paper);
+  }
+  .task-check:hover{border-color:var(--sage);}
+  .task-body{flex:1;min-width:0;}
+  .task-top{display:flex;align-items:center;gap:8px;margin-bottom:4px;flex-wrap:wrap;}
+  .task-id{
+    font-family:var(--font-mono);font-size:10px;color:var(--ink-faint);
+    display:flex;align-items:center;gap:3px;
+  }
+  .task-id::before{content:"✛";font-size:9px;opacity:.7;}
+  .task-title{font-weight:600;font-size:13.5px;}
+  .task-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-dim);}
+  .task-meta .owner{font-family:var(--font-mono);}
+  .task-meta .due{font-family:var(--font-mono);}
+  .task-meta .due.today{color:var(--wine-bright);font-weight:600;}
+  .badge{
+    font-family:var(--font-mono);font-size:9.5px;font-weight:600;
+    padding:2px 7px;border-radius:20px;letter-spacing:.3px;flex-shrink:0;
+  }
+  .badge-p0{background:var(--wine-bg);color:var(--wine);}
+  .badge-p1{background:var(--gold-bg);color:var(--gold);}
+  .badge-p2{background:var(--paper-3);color:var(--ink-dim);}
+  .badge-p3{background:var(--paper-3);color:var(--ink-faint);}
+  .empty-mini{color:var(--ink-faint);font-size:12.5px;font-family:var(--font-mono);padding:14px 4px;}
+  .empty-state{
+    background:var(--paper-2);border:1px dashed var(--line);border-radius:var(--radius);
+    padding:34px 24px;text-align:center;color:var(--ink-dim);
+  }
+  .empty-state .big{font-size:26px;margin-bottom:8px;}
+  .empty-state h4{font-family:var(--font-display);font-size:15px;margin:0 0 6px 0;color:var(--ink);}
+  .empty-state p{font-size:12.5px;margin:0 0 14px 0;color:var(--ink-faint);max-width:38ch;margin-left:auto;margin-right:auto;}
+
+  /* ---------- PROJECT MINI CARDS ---------- */
+  .proj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;}
+  .proj-mini{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;}
+  .proj-mini:hover{border-color:var(--ink-faint);}
+  .proj-mini .name{font-family:var(--font-display);font-weight:700;font-size:14px;margin-bottom:8px;}
+  .route{position:relative;height:7px;background:var(--paper-3);border-radius:4px;margin-bottom:6px;}
+  .route-fill{position:absolute;left:0;top:0;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--wine) 0%,var(--wine-bright) 55%,var(--gold-bright) 100%);}
+  .route-marker{position:absolute;top:-6px;transform:translateX(-50%);font-size:12px;}
+  .proj-mini .row2{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-faint);font-family:var(--font-mono);margin-bottom:6px;}
+  .proj-mini .next{font-size:11.5px;color:var(--ink-dim);}
+  .proj-mini .next b{color:var(--ink);font-weight:600;}
+
+  /* ---------- STATUS PILL ---------- */
+  .status-pill{font-family:var(--font-mono);font-size:9.5px;font-weight:600;padding:2px 7px;border-radius:20px;}
+  .st-ACTIVE{background:var(--wine-bg);color:var(--wine);}
+  .st-BACKLOG{background:var(--paper-3);color:var(--ink-faint);}
+  .st-READY{background:var(--gold-bg);color:var(--gold);}
+  .st-WAITING{background:var(--paper-3);color:var(--ink-dim);}
+  .st-BLOCKED{background:var(--wine-bg);color:var(--wine);}
+  .st-DONE{background:var(--sage-bg);color:var(--sage);}
+  .st-PARKED{background:var(--paper-3);color:var(--ink-faint);}
+
+  /* ---------- MY DAY ---------- */
+  .myday-grid{display:grid;grid-template-columns:1fr;gap:20px;max-width:640px;}
+  .myday-block{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:18px;}
+  .myday-block h3{margin:0 0 12px 0;font-family:var(--font-display);font-size:14.5px;display:flex;align-items:center;gap:8px;font-weight:700;}
+  .myday-tag{font-family:var(--font-mono);font-size:10px;color:var(--ink-faint);font-weight:400;}
+
+  /* ---------- FILTERS / FORM CONTROLS ---------- */
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;}
+  select, input[type=text], input[type=number]{
+    background:var(--paper);border:1px solid var(--line);color:var(--ink);
+    font-family:var(--font-body);font-size:12.5px;padding:7px 10px;border-radius:7px;outline:none;
+  }
+  select:focus, input:focus{border-color:var(--wine-bright);}
+  .backlog-count{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-faint);margin-left:auto;align-self:center;}
+  .backlog-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--paper-2);}
+  .backlog-row{
+    display:grid;grid-template-columns:90px 1fr 90px 100px 110px 110px 90px;
+    gap:10px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line-soft);
+    cursor:pointer;font-size:12.5px;
+  }
+  .backlog-row:last-child{border-bottom:none;}
+  .backlog-row:hover{background:var(--paper);}
+  .backlog-head{color:var(--ink-faint);font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.5px;padding:0 12px 8px 12px;}
+  @media(max-width:900px){.backlog-row,.backlog-head{grid-template-columns:70px 1fr 70px 90px;}
+    .backlog-row span:nth-child(5),.backlog-row span:nth-child(6),.backlog-row span:nth-child(7){display:none;}
+  }
+
+  /* ---------- AI TEAM / CLIENTS shared "roster" pattern ---------- */
+  .roster-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;}
+  .roster-card{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;text-align:center;}
+  .roster-card:hover{border-color:var(--wine-bright);}
+  .roster-card .emoji{font-size:22px;margin-bottom:6px;}
+  .roster-card .name{font-family:var(--font-display);font-weight:700;font-size:13px;}
+  .roster-card .role{font-family:var(--font-mono);font-size:10px;color:var(--ink-faint);margin:3px 0 8px 0;}
+  .roster-card .n{font-family:var(--font-mono);font-size:20px;font-weight:600;color:var(--wine-bright);}
+  .roster-card .n small{font-size:10px;color:var(--ink-faint);font-weight:400;}
+  .roster-card.selected{border-color:var(--wine-bright);background:var(--paper);box-shadow:0 0 0 1px var(--wine-bright);}
+  .roster-detail{margin-top:20px;}
+  .inline-warning{
+    background:var(--wine-bg);border:1px solid rgba(143,30,59,0.25);color:var(--wine);
+    font-size:11.5px;font-family:var(--font-mono);padding:7px 10px;border-radius:7px;margin-bottom:10px;
+    display:inline-flex;gap:6px;align-items:center;
+  }
+  .add-roster-card{
+    background:transparent;border:1.5px dashed var(--line);border-radius:12px;padding:14px;
+    display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink-faint);
+    font-family:var(--font-mono);font-size:12px;min-height:120px;
+  }
+  .add-roster-card:hover{border-color:var(--wine-bright);color:var(--wine-bright);}
+
+  /* ---------- SALES PIPELINE ---------- */
+  .pipeline{display:grid;grid-auto-flow:column;grid-auto-columns:230px;gap:12px;overflow-x:auto;padding-bottom:10px;}
+  .pipe-col{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:10px;min-height:80px;}
+  .pipe-col-head{display:flex;justify-content:space-between;align-items:center;font-family:var(--font-mono);font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:var(--ink-faint);padding:2px 4px 10px 4px;}
+  .pipe-col-head .n{background:var(--paper-3);border-radius:20px;padding:1px 7px;color:var(--ink-dim);}
+  .lead-card{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:10px;margin-bottom:8px;cursor:pointer;}
+  .lead-card:hover{border-color:var(--wine-bright);}
+  .lead-card .company{font-weight:700;font-size:12.5px;margin-bottom:3px;}
+  .lead-card .contact{font-size:11px;color:var(--ink-dim);margin-bottom:6px;}
+  .lead-card .na{font-size:10.5px;color:var(--ink-dim);border-top:1px dashed var(--line);padding-top:6px;margin-top:2px;}
+  .lead-card .na b{color:var(--ink);}
+  .lead-card .value{font-family:var(--font-mono);font-size:10.5px;color:var(--gold);margin-top:4px;}
+  .needs-na{
+    background:var(--wine-bg);border:1px solid rgba(143,30,59,0.25);border-radius:var(--radius);padding:14px;margin-bottom:20px;
+  }
+  .needs-na .h{font-family:var(--font-mono);font-size:10.5px;color:var(--wine);text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px;font-weight:600;}
+
+  /* ---------- MODAL ---------- */
+  .modal-overlay{
+    position:fixed;inset:0;background:rgba(30,26,22,.45);backdrop-filter:blur(2px);
+    display:none;align-items:flex-start;justify-content:center;z-index:100;padding:6vh 20px;overflow-y:auto;
+  }
+  .modal-overlay.open{display:flex;}
+  .modal{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    width:100%;max-width:560px;padding:24px;box-shadow:0 20px 50px rgba(30,26,22,.15);
+  }
+  .modal-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px;}
+  .modal-head .mid{font-family:var(--font-mono);font-size:11px;color:var(--ink-faint);margin-bottom:4px;}
+  .modal-head h2{font-family:var(--font-display);font-size:18px;margin:0;font-weight:700;}
+  .modal-close{background:none;border:none;color:var(--ink-faint);font-size:20px;cursor:pointer;line-height:1;padding:2px 6px;}
+  .modal-close:hover{color:var(--ink);}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
+  .field{margin-bottom:12px;}
+  .field label{display:block;font-family:var(--font-mono);font-size:10px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px;}
+  .field select,.field input,.field textarea{width:100%;}
+  .field textarea{
+    background:var(--paper);border:1px solid var(--line);color:var(--ink);
+    font-family:var(--font-body);font-size:13px;padding:9px 10px;border-radius:7px;resize:vertical;min-height:60px;outline:none;
+  }
+  .field textarea:focus{border-color:var(--wine-bright);}
+  .modal-foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);}
+  .modal-foot .left{display:flex;gap:8px;}
+
+  h2,h3{color:var(--ink);}
+  .toast{
+    position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);
+    background:var(--ink);border:1px solid var(--ink);color:var(--paper);
+    padding:10px 18px;border-radius:9px;font-size:12.5px;font-family:var(--font-mono);
+    opacity:0;transition:opacity .2s, transform .2s;z-index:200;pointer-events:none;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">DM</div>
+    <div class="brand-text">
+      <b>digital<em>map</em></b>
+      <span>digitalmap.pl</span>
+    </div>
+  </div>
+
+  <div class="nav-group">
+    <div class="nav-label">Dziś</div>
+    <div class="nav-item active" data-view="command"><span class="ic">🏠</span> Command Center</div>
+    <div class="nav-item" data-view="myday"><span class="ic">☀️</span> My Day</div>
+  </div>
+
+  <div class="nav-group">
+    <div class="nav-label">Praca</div>
+    <div class="nav-item" data-view="projects"><span class="ic">📋</span> Projects</div>
+    <div class="nav-item" data-view="backlog"><span class="ic">🧱</span> Backlog</div>
+    <div class="nav-item" data-view="clients"><span class="ic">👥</span> Clients</div>
+    <div class="nav-item" data-view="sales"><span class="ic">💰</span> Sales</div>
+    <div class="nav-item" data-view="ai"><span class="ic">🤖</span> AI Team</div>
+  </div>
+
+  <div class="nav-group">
+    <div class="nav-label">Później (V2)</div>
+    <div class="nav-item disabled"><span class="ic">💵</span> Finance</div>
+    <div class="nav-item disabled"><span class="ic">🏆</span> Portfolio</div>
+    <div class="nav-item disabled"><span class="ic">⚙️</span> Systems</div>
+  </div>
+
+  <div class="sidebar-foot">digitalmap.pl · Command Center</div>
+</div>
+
+<div class="main">
+  <div class="topbar">
+    <div>
+      <h1 id="viewTitle">Command Center</h1>
+      <div class="sub" id="viewSub">25.08.2026 · poniedziałek</div>
+    </div>
+    <div class="topbar-actions">
+      <button class="btn btn-primary" id="btnNewTask">+ Nowy task</button>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- ================= COMMAND CENTER ================= -->
+    <div class="view active" id="view-command">
+      <div class="hud" id="hud"></div>
+
+      <div class="board-cols">
+        <div>
+          <div class="section">
+            <div class="section-head">
+              <div class="section-title"><span class="dot" style="background:var(--wine-bright)"></span> TODAY</div>
+              <div class="section-meta" id="todayMeta"></div>
+            </div>
+            <div id="todayList"></div>
+          </div>
+
+          <div class="section">
+            <div class="section-head">
+              <div class="section-title"><span class="dot" style="background:var(--gold)"></span> IN PROGRESS</div>
+              <div class="section-meta" id="wipMeta"></div>
+            </div>
+            <div id="wipList"></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section">
+            <div class="section-head">
+              <div class="section-title"><span class="dot" style="background:var(--ink-faint)"></span> NEXT UP</div>
+              <div class="section-meta">max 5</div>
+            </div>
+            <div id="nextList"></div>
+          </div>
+
+          <div class="section">
+            <div class="section-head">
+              <div class="section-title"><span class="dot" style="background:var(--wine)"></span> BLOCKED</div>
+              <div class="section-meta" id="blockedMeta"></div>
+            </div>
+            <div id="blockedList"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div class="section-title"><span class="dot" style="background:var(--sage)"></span> PROJECTS</div>
+        </div>
+        <div class="proj-grid" id="projMiniGrid"></div>
+      </div>
+    </div>
+
+    <!-- ================= MY DAY ================= -->
+    <div class="view" id="view-myday">
+      <div class="myday-grid">
+        <div class="myday-block">
+          <h3>🔴 Must Do <span class="myday-tag">— max 3</span></h3>
+          <div id="mustDo"></div>
+        </div>
+        <div class="myday-block">
+          <h3>🟠 Should Do <span class="myday-tag">— 2–3</span></h3>
+          <div id="shouldDo"></div>
+        </div>
+        <div class="myday-block">
+          <h3>🟢 If Time <span class="myday-tag">— opcjonalne</span></h3>
+          <div id="ifTime"></div>
+        </div>
+        <div class="myday-block">
+          <h3>🤖 Czeka na AI <span class="myday-tag" id="aiWaitCount"></span></h3>
+          <div id="aiWaiting"></div>
+        </div>
+        <div class="myday-block">
+          <h3>🚧 Zablokowane <span class="myday-tag" id="blockedCount"></span></h3>
+          <div id="myDayBlocked"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PROJECTS ================= -->
+    <div class="view" id="view-projects">
+      <div class="topbar-actions" style="margin-bottom:16px;">
+        <button class="btn" id="btnNewProject">+ Nowy projekt</button>
+      </div>
+      <div class="proj-grid" id="projectsFull" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr));"></div>
+    </div>
+
+    <!-- ================= BACKLOG ================= -->
+    <div class="view" id="view-backlog">
+      <div class="filters">
+        <input type="text" id="fSearch" placeholder="Szukaj taska..." style="min-width:180px;">
+        <select id="fPriority"><option value="">Priority: wszystkie</option><option>P0</option><option>P1</option><option>P2</option><option>P3</option></select>
+        <select id="fPhase"><option value="">Faza: wszystkie</option></select>
+        <select id="fOwnerType"><option value="">Owner: wszyscy</option><option value="me">Me</option><option value="ai">AI</option><option value="external">External</option></select>
+        <select id="fStatus"><option value="">Status: wszystkie</option><option>BACKLOG</option><option>READY</option><option>ACTIVE</option><option>BLOCKED</option><option>DONE</option><option>PARKED</option></select>
+        <div class="backlog-count" id="backlogCount"></div>
+      </div>
+      <div id="backlogWrap">
+        <div class="backlog-head backlog-row">
+          <span>ID</span><span>Title</span><span>Priority</span><span>Status</span><span>Owner</span><span>Klient</span><span>Due</span>
+        </div>
+        <div class="backlog-list" id="backlogList"></div>
+      </div>
+    </div>
+
+    <!-- ================= CLIENTS ================= -->
+    <div class="view" id="view-clients">
+      <div class="roster-grid" id="clientGrid"></div>
+      <div class="roster-detail" id="clientDetail"></div>
+    </div>
+
+    <!-- ================= SALES ================= -->
+    <div class="view" id="view-sales">
+      <div class="topbar-actions" style="margin-bottom:16px;">
+        <button class="btn btn-primary" id="btnNewLead">+ Nowy lead</button>
+      </div>
+      <div id="needsNaBlock"></div>
+      <div class="pipeline" id="pipeline"></div>
+    </div>
+
+    <!-- ================= AI TEAM ================= -->
+    <div class="view" id="view-ai">
+      <div class="roster-grid" id="aiGrid"></div>
+      <div class="roster-detail" id="aiDetail"></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ================= TASK MODAL ================= -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <div class="mid" id="mTaskId"></div>
+        <h2 id="mTaskTitleView">Task</h2>
+      </div>
+      <button class="modal-close" id="modalClose">✕</button>
+    </div>
+
+    <div class="field">
+      <label>Title</label>
+      <input type="text" id="mTitle" style="width:100%;">
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Status</label>
+        <select id="mStatus">
+          <option>BACKLOG</option><option>READY</option><option>ACTIVE</option><option>WAITING</option><option>BLOCKED</option><option>DONE</option><option>PARKED</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Priority</label>
+        <select id="mPriority"><option>P0</option><option>P1</option><option>P2</option><option>P3</option></select>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Owner</label>
+        <select id="mOwner"></select>
+      </div>
+      <div class="field">
+        <label>Due Date</label>
+        <input type="text" id="mDue" placeholder="DD.MM.RRRR">
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Klient</label>
+        <select id="mClient"></select>
+      </div>
+      <div class="field">
+        <label>Projekt</label>
+        <select id="mProject"></select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Faza</label>
+      <select id="mPhase">
+        <option>Recovery</option><option>Cash + Proof</option><option>ICP</option><option>Offer</option><option>Sales</option><option>Website</option><option>Growth</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Next Action</label>
+      <input type="text" id="mNextAction" style="width:100%;">
+    </div>
+
+    <div class="field">
+      <label>Opis</label>
+      <textarea id="mDescription"></textarea>
+    </div>
+
+    <div class="field" id="aiOutputField">
+      <label>AI Output (link / plik / notatka) — wymagane przed DONE</label>
+      <textarea id="mAiOutput" placeholder="np. link do PR, plik z copy, notatka z wynikiem..."></textarea>
+    </div>
+
+    <div id="modalWarning"></div>
+
+    <div class="modal-foot">
+      <div class="left">
+        <button class="btn btn-primary btn-sm" id="btnSave">Zapisz</button>
+        <button class="btn btn-sm" id="btnMarkDone">Oznacz DONE</button>
+      </div>
+      <button class="btn btn-ghost btn-sm" id="btnDelete">Usuń task</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PROJECT MODAL ================= -->
+<div class="modal-overlay" id="projModalOverlay">
+  <div class="modal">
+    <div class="modal-head">
+      <div><div class="mid">PROJEKT</div><h2>Nowy projekt</h2></div>
+      <button class="modal-close" id="projModalClose">✕</button>
+    </div>
+    <div class="field"><label>Nazwa</label><input type="text" id="pName" style="width:100%;"></div>
+    <div class="field-row">
+      <div class="field"><label>Status</label><select id="pStatus"><option>BACKLOG</option><option>READY</option><option>ACTIVE</option><option>WAITING</option><option>BLOCKED</option><option>DONE</option><option>PARKED</option></select></div>
+      <div class="field"><label>Priority</label><select id="pPriority"><option>P0</option><option>P1</option><option>P2</option><option>P3</option></select></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>Klient</label><select id="pClient"></select></div>
+      <div class="field"><label>Deadline</label><input type="text" id="pDeadline" placeholder="DD.MM.RRRR lub ASAP"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>Revenue potential</label><input type="text" id="pRevenue" placeholder="np. 4 000 zł"></div>
+      <div class="field"><label>Owner</label><input type="text" id="pOwner" value="Me"></div>
+    </div>
+    <div class="field"><label>Next Action</label><input type="text" id="pNextAction" style="width:100%;"></div>
+    <div class="modal-foot">
+      <div class="left"><button class="btn btn-primary btn-sm" id="btnSaveProject">Zapisz projekt</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CLIENT MODAL ================= -->
+<div class="modal-overlay" id="clientModalOverlay">
+  <div class="modal">
+    <div class="modal-head">
+      <div><div class="mid">KLIENT</div><h2>Nowy klient</h2></div>
+      <button class="modal-close" id="clientModalClose">✕</button>
+    </div>
+    <div class="field"><label>Nazwa</label><input type="text" id="cName" style="width:100%;"></div>
+    <div class="field-row">
+      <div class="field"><label>Status</label><select id="cStatus"><option>ACTIVE</option><option>PROSPECT</option><option>PAUSED</option><option>DONE</option></select></div>
+      <div class="field"><label>Owner</label><input type="text" id="cOwner" value="Me"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>Revenue</label><input type="text" id="cRevenue" placeholder="np. Potential / 2 000 zł mrr"></div>
+      <div class="field"><label>Last Contact</label><input type="text" id="cLastContact" placeholder="DD.MM.RRRR"></div>
+    </div>
+    <div class="field"><label>Next Action</label><input type="text" id="cNextAction" style="width:100%;"></div>
+    <div class="field"><label>Potencjał (kolejne usługi)</label><input type="text" id="cPotential" placeholder="np. SEO, Social, PPC" style="width:100%;"></div>
+    <div class="modal-foot">
+      <div class="left"><button class="btn btn-primary btn-sm" id="btnSaveClient">Zapisz klienta</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= LEAD MODAL ================= -->
+<div class="modal-overlay" id="leadModalOverlay">
+  <div class="modal">
+    <div class="modal-head">
+      <div><div class="mid" id="lLeadId">LEAD</div><h2 id="lModalTitle">Nowy lead</h2></div>
+      <button class="modal-close" id="leadModalClose">✕</button>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>Company</label><input type="text" id="lCompany" style="width:100%;"></div>
+      <div class="field"><label>Contact</label><input type="text" id="lContact" style="width:100%;"></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>ICP</label><input type="text" id="lIcp" style="width:100%;"></div>
+      <div class="field"><label>Source</label><input type="text" id="lSource" style="width:100%;" placeholder="np. LinkedIn, polecenie"></div>
+    </div>
+    <div class="field"><label>Pain</label><input type="text" id="lPain" style="width:100%;"></div>
+    <div class="field-row">
+      <div class="field"><label>Owner</label><select id="lOwner"></select></div>
+      <div class="field"><label>Status</label>
+        <select id="lStatus"><option>Lead</option><option>Qualified</option><option>Contacted</option><option>Replied</option><option>Call</option><option>Proposal</option><option>Won</option><option>Lost</option></select>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>Next Action</label><input type="text" id="lNextAction" style="width:100%;"></div>
+      <div class="field"><label>Next Action Date</label><input type="text" id="lNextActionDate" placeholder="DD.MM.RRRR" style="width:100%;"></div>
+    </div>
+    <div class="field"><label>Potential Value</label><input type="text" id="lValue" placeholder="np. 3 000 zł" style="width:100%;"></div>
+    <div class="modal-foot">
+      <div class="left"><button class="btn btn-primary btn-sm" id="btnSaveLead">Zapisz leada</button></div>
+      <button class="btn btn-ghost btn-sm" id="btnDeleteLead">Usuń</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============================================================
+   DATA MODEL
+   ============================================================ */
+const TODAY_STR = "25.08.2026";
+
+const aiTeam = [
+  {id:"jack",   name:"Jack",   role:"Copywriting", emoji:"🤖"},
+  {id:"zach",   name:"Zach",   role:"PM / Kanban Ops", emoji:"🤖"},
+  {id:"roman",  name:"Roman",  role:"Webdev", emoji:"🤖"},
+  {id:"owen",   name:"Owen",   role:"SEO", emoji:"🤖"},
+  {id:"gerard", name:"Gerard", role:"Design", emoji:"🤖"},
+  {id:"ania",   name:"Ania",   role:"Content", emoji:"🤖"},
+  {id:"alex",   name:"Alex",   role:"Analytics", emoji:"🤖"},
+  {id:"edward", name:"Edward", role:"QA", emoji:"🤖"},
+  {id:"victor", name:"Victor", role:"Ads", emoji:"🤖"},
+  {id:"paul",   name:"Paul",   role:"Code / GitHub", emoji:"🤖"},
+  {id:"maya",   name:"Maya",   role:"Research", emoji:"🤖"},
+  {id:"leo",    name:"Leo",    role:"CRM", emoji:"🤖"},
+];
+
+let clients = [
+  {id:"CLI-ZOS", name:"Zosia — DoPoznania.com", status:"ACTIVE", owner:"Me", revenue:"—", lastContact:"", nextAction:"Podpięcie formularza + test zgłoszeń", potential:""},
+  {id:"CLI-ANN", name:"Anna — PsycholozkaPoznania.pl", status:"ACTIVE", owner:"Me", revenue:"—", lastContact:"", nextAction:"Keyword research → mapa keywords → Meta Titles/Descriptions", potential:"SEO, dalsza opieka contentowa"},
+  {id:"CLI-MOK", name:"Mokosz — Akademia Dawnej Magii", status:"ACTIVE", owner:"Me", revenue:"—", lastContact:"", nextAction:"Discovery marki: cel strony, grupy odbiorców, oferta", potential:"Kursy, retreaty, dalsza rozbudowa strony"},
+];
+
+let projects = [
+  {id:"PRJ-ZOS", name:"DoPoznania.com — MVP", status:"ACTIVE", priority:"P0", client:"CLI-ZOS", deadline:"ASAP", revenue:"", owner:"Me", nextAction:"Podpiąć formularz do kodu HTML, wykonać test i sprawdzić odbiór zgłoszeń na mailu", progress:33},
+  {id:"PRJ-ANN", name:"PsycholozkaPoznania.pl — MVP + SEO basics", status:"ACTIVE", priority:"P0", client:"CLI-ANN", deadline:"", revenue:"", owner:"Me", nextAction:"Przygotować keyword research i mapę keywords → sekcje strony", progress:21},
+  {id:"PRJ-MOK", name:"Mokosz — Akademia Dawnej Magii (Landing MVP)", status:"ACTIVE", priority:"P1", client:"CLI-MOK", deadline:"", revenue:"", owner:"Me", nextAction:"Zebrać / uporządkować informacje o marce (discovery)", progress:0},
+];
+
+let tasks = [
+  // ===== ZOSIA — DoPoznania.com =====
+  {id:"ZOS-01", title:"Przygotować MVP strony", status:"DONE", priority:"P0", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ZOS-02", title:"Postawić MVP na domenie DoPoznania.com", status:"DONE", priority:"P0", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ZOS-03", title:"Utworzyć nową skrzynkę mailową", status:"DONE", priority:"P0", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ZOS-04", title:"Utworzyć projekt w Formspree", status:"DONE", priority:"P0", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ZOS-05", title:"Podpiąć formularz do kodu HTML", status:"ACTIVE", priority:"P0", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"Dokończyć integrację Formspree z formularzem", due:"", today:true, description:"", aiOutput:""},
+  {id:"ZOS-06", title:"Wykonać test formularza", status:"READY", priority:"P0", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ZOS-07", title:"Sprawdzić poprawność odbierania zgłoszeń na mailu", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ZOS-08", title:"Sprawdzić mobile / desktop", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ZOS-09", title:"Quality Check po stronie Zosi", status:"WAITING", priority:"P0", owner:"external", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"Czeka na feedback klientki", due:"", today:false, description:"", aiOutput:""},
+  {id:"ZOS-10", title:"Wprowadzić poprawki po Quality Check", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ZOS-11", title:"Finalny test całego flow zapisu", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ZOS-12", title:"Oznaczyć MVP jako DONE", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ZOS", project:"PRJ-ZOS", phase:"Website", nextAction:"", due:"", today:false, description:"Definition of Done: strona działa → formularz działa → zgłoszenie dochodzi → Zosia robi QC → ewentualne poprawki → finalny test.", aiOutput:""},
+
+  // ===== ANNA — PsycholozkaPoznania.pl =====
+  {id:"ANN-01", title:"Przygotować analizę wstępnego copy", status:"DONE", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-02", title:"Przygotować nowy design V2", status:"DONE", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-03", title:"Przygotować bardziej interaktywny Landing Page", status:"DONE", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-04", title:"Poprawić layout strony", status:"DONE", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-05", title:"Ustalić wstępną strukturę sekcji Landing Page", status:"DONE", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-06", title:"Utworzyć dashboard PM projektu", status:"ACTIVE", priority:"P1", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"Dopiąć / podłączyć dashboard", due:"", today:true, description:"Not connected — wymaga dopięcia do bieżącego workflow.", aiOutput:""},
+  {id:"ANN-07", title:"Utworzyć plik do Keyword Research", status:"DONE", priority:"P1", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-08", title:"Przygotować keyword research", status:"READY", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-09", title:"Przygotować mapę keywords → sekcje strony", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-10", title:"Przygotować Meta Titles", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-11", title:"Przygotować Meta Descriptions", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-12", title:"Uzupełnić / zweryfikować zdjęcia na szablonie", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-13", title:"Finalnie zweryfikować copy z Anną", status:"WAITING", priority:"P0", owner:"external", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"Czeka na review klientki", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-14", title:"Zebrać feedback Anny do tekstów", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-15", title:"Wprowadzić zaakceptowane poprawki copy", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-16", title:"Uzupełnić finalne treści na Landing Page", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-17", title:"Zaimplementować finalny design", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-18", title:"Mobile QA", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-19", title:"Desktop QA", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-20", title:"Sprawdzić CTA i ścieżkę kontaktu", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-21", title:"Sprawdzić formularz / kontakt", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-22", title:"Sprawdzić podstawowe SEO on-page", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-23", title:"Sprawdzić indexację / sitemap / GSC", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-24", title:"Finalny Content + SEO QA", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-25", title:"Client Review", status:"BACKLOG", priority:"P0", owner:"external", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-26", title:"Wprowadzić finalne poprawki", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-27", title:"Final approval", status:"BACKLOG", priority:"P0", owner:"external", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"ANN-28", title:"Oznaczyć MVP jako DONE", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-ANN", project:"PRJ-ANN", phase:"Website", nextAction:"", due:"", today:false, description:"Scope: najpierw Landing Page → copy → zdjęcia → SEO basics → QA → approval. Nie wrzucać całego bloga / pełnej strategii contentowej / zaawansowanego SEO.", aiOutput:""},
+
+  // ===== MOKOSZ — Akademia Dawnej Magii =====
+  {id:"MOK-01", title:"Zebrać / uporządkować informacje o marce", status:"READY", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"Kluczowy pierwszy krok discovery — bez niego reszta stanie w miejscu.", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-02", title:"Ustalić główny cel strony", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-03", title:"Ustalić główne grupy odbiorców", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-04", title:"Ustalić główną ofertę Akademii", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-05", title:"Ustalić nazewnictwo oferty", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-06", title:"Ustalić kierunek komunikacji marki", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-07", title:"Przygotować moodboard / visual direction", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-08", title:"Ustalić kierunek designu strony", status:"ACTIVE", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:true, description:"", aiOutput:""},
+  {id:"MOK-09", title:"Zaprojektować strukturę Landing Page", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-10", title:"Zaprojektować Hero Section", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-11", title:"Zaprojektować sekcję „czym jest Akademia”", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-12", title:"Zaprojektować sekcję oferty", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-13", title:"Zaprojektować sekcję kursów / szkoleń", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-14", title:"Zaprojektować sekcję retreatów / obozów", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-15", title:"Zaprojektować sekcję o Mokosz", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-16", title:"Zaprojektować CTA / kontakt", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-17", title:"Przygotować pierwszą wersję copy", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-18", title:"Przygotować / dobrać zdjęcia i materiały wizualne", status:"BACKLOG", priority:"P1", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-19", title:"Zbudować prototyp Landing Page", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-20", title:"Review prototypu wewnętrzny", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-21", title:"Review klienta", status:"BACKLOG", priority:"P0", owner:"external", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-22", title:"Wprowadzić poprawki po feedbacku", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-23", title:"Implementacja strony MVP", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-24", title:"Podpiąć formularz / kontakt", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-25", title:"Mobile QA", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-26", title:"Desktop QA", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-27", title:"Sprawdzić CTA i ścieżkę konwersji", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-28", title:"Finalny review klienta", status:"BACKLOG", priority:"P0", owner:"external", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-29", title:"Wprowadzić finalne poprawki", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"", aiOutput:""},
+  {id:"MOK-30", title:"Oznaczyć MVP jako DONE", status:"BACKLOG", priority:"P0", owner:"me", client:"CLI-MOK", project:"PRJ-MOK", phase:"Website", nextAction:"", due:"", today:false, description:"Duży komponent discovery — nie budować od razu całej rozbudowanej strony (blog, wszystkie podstrony) zanim nie domkniemy fundamentów marki i oferty.", aiOutput:""},
+];
+
+let leads = [];
+
+let idCounters = {task:70, project:3, client:3, lead:0};
+function nextId(prefix, key){ idCounters[key]++; return prefix+"-"+String(idCounters[key]).padStart(2,'0'); }
+
+let selectedTaskId = null;
+let selectedAiId = null;
+let selectedClientId = null;
+let editingLeadId = null;
+
+const PIPELINE_STAGES = ["Lead","Qualified","Contacted","Replied","Call","Proposal","Won","Lost"];
+
+/* ============================================================
+   HELPERS
+   ============================================================ */
+function ownerLabel(ownerId){
+  if(ownerId==="me") return "👤 Me";
+  if(ownerId==="external") return "👥 External";
+  const ai = aiTeam.find(a=>a.id===ownerId);
+  return ai ? `🤖 ${ai.name}` : (ownerId||"—");
+}
+function ownerType(ownerId){
+  if(ownerId==="me") return "me";
+  if(ownerId==="external") return "external";
+  return "ai";
+}
+function projectName(pid){
+  const p = projects.find(p=>p.id===pid);
+  return p ? p.name : "—";
+}
+function clientName(cid){
+  const c = clients.find(c=>c.id===cid);
+  return c ? c.name : "—";
+}
+function isAiOwner(ownerId){ return aiTeam.some(a=>a.id===ownerId); }
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 1800);
+}
+function emptyState(icon, title, text, btnLabel, btnId){
+  return `<div class="empty-state">
+    <div class="big">${icon}</div>
+    <h4>${title}</h4>
+    <p>${text}</p>
+    ${btnLabel ? `<button class="btn btn-primary btn-sm" id="${btnId}">${btnLabel}</button>` : ''}
+  </div>`;
+}
+
+/* ============================================================
+   RENDER: COMMAND CENTER
+   ============================================================ */
+function renderHud(){
+  const active = projects.filter(p=>p.status==="ACTIVE").length;
+  const wip = tasks.filter(t=>t.status==="ACTIVE").length;
+  const blocked = tasks.filter(t=>t.status==="BLOCKED").length;
+  const dueSoon = tasks.filter(t=>t.today || t.due===TODAY_STR).length;
+  const items = [
+    {label:"Cash", value:"0 zł"},
+    {label:"Revenue MTD", value:"0 zł"},
+    {label:"Active Projects", value:active, cls: active>0 ? "good" : ""},
+    {label:"WIP", value:wip, cls: wip>2 ? "bad" : ""},
+    {label:"Blocked", value:blocked, cls: blocked>0 ? "bad" : ""},
+    {label:"Due Soon", value:dueSoon, cls: dueSoon>0 ? "warn" : ""},
+  ];
+  document.getElementById('hud').innerHTML = items.map(i=>`
+    <div class="hud-item ${i.cls||''}">
+      <div class="label">${i.label}</div>
+      <div class="value">${i.value}</div>
+    </div>`).join('');
+}
+
+function taskCardHtml(t){
+  const dueClass = (t.due===TODAY_STR||t.today) ? "today" : "";
+  return `<div class="task" data-id="${t.id}">
+    <div class="task-check">✓</div>
+    <div class="task-body">
+      <div class="task-top">
+        <span class="task-id">${t.id}</span>
+        <span class="badge badge-${t.priority.toLowerCase()}">${t.priority}</span>
+      </div>
+      <div class="task-title">${t.title}</div>
+      <div class="task-meta">
+        <span>${t.client ? clientName(t.client) : (t.project ? projectName(t.project) : '—')}</span>
+        <span class="owner">${ownerLabel(t.owner)}</span>
+        <span class="due ${dueClass}">${t.due||'—'}</span>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderCommand(){
+  renderHud();
+
+  const today = tasks.filter(t=> (t.today || t.due===TODAY_STR) && t.status!=="DONE");
+  document.getElementById('todayMeta').textContent = today.length + " zadań";
+  document.getElementById('todayList').innerHTML = today.length ? today.map(taskCardHtml).join('') :
+    `<div class="empty-mini">Brak zadań na dziś. Dodaj pierwszy task, żeby zapełnić Command Center.</div>`;
+
+  const wip = tasks.filter(t=>t.status==="ACTIVE");
+  const wipMeta = document.getElementById('wipMeta');
+  wipMeta.textContent = wip.length + " / 2";
+  wipMeta.className = "section-meta" + (wip.length>2 ? " alert" : "");
+  document.getElementById('wipList').innerHTML = (wip.length ? wip.map(taskCardHtml).join('') :
+    `<div class="empty-mini">Nic w toku.</div>`) +
+    (wip.length>2 ? `<div class="inline-warning" style="margin-top:8px;">⚠️ WIP LIMIT EXCEEDED — masz ${wip.length} zadań w toku, limit to 2</div>` : "");
+
+  const next = tasks.filter(t=>t.status==="READY").sort((a,b)=>(a.due||'').localeCompare(b.due||'')).slice(0,5);
+  document.getElementById('nextList').innerHTML = next.length ? next.map(taskCardHtml).join('') :
+    `<div class="empty-mini">Backlog gotowych zadań jest pusty.</div>`;
+
+  const blocked = tasks.filter(t=>t.status==="BLOCKED");
+  document.getElementById('blockedMeta').textContent = blocked.length + " zadań";
+  document.getElementById('blockedList').innerHTML = blocked.length ? blocked.map(t=>`
+    <div class="task" data-id="${t.id}">
+      <div class="task-check" style="border-color:var(--wine);"></div>
+      <div class="task-body">
+        <div class="task-top"><span class="task-id">${t.id}</span><span class="badge badge-${t.priority.toLowerCase()}">${t.priority}</span></div>
+        <div class="task-title">${t.title}</div>
+        <div class="task-meta"><span>Blocked by: <b style="color:var(--wine)">${t.blockedBy||'?'}</b></span></div>
+      </div>
+    </div>`).join('') : `<div class="empty-mini">Nic nie jest zablokowane 🎉</div>`;
+
+  document.getElementById('projMiniGrid').innerHTML = projects.length ? projects.map(projMiniHtml).join('') :
+    emptyState('📋','Brak projektów','Dodaj pierwszy projekt, żeby zacząć śledzić postęp.','+ Nowy projekt','emptyNewProjectBtn1');
+}
+
+function projMiniHtml(p){
+  return `<div class="proj-mini" data-pid="${p.id}">
+    <div class="name">${p.name}</div>
+    <div class="route"><div class="route-fill" style="width:${p.progress}%"></div><div class="route-marker" style="left:${p.progress}%;">📍</div></div>
+    <div class="row2"><span>${p.progress}%</span><span class="status-pill st-${p.status}">${p.status}</span></div>
+    <div class="next">Next: <b>${p.nextAction||'—'}</b></div>
+  </div>`;
+}
+
+/* ============================================================
+   RENDER: MY DAY
+   ============================================================ */
+function renderMyDay(){
+  const mustDo = tasks.filter(t=>t.priority==="P0" && t.status!=="DONE" && (t.today||t.due===TODAY_STR||t.status==="ACTIVE")).slice(0,3);
+  const shouldDo = tasks.filter(t=>t.priority==="P1" && t.status==="READY").slice(0,3);
+  const ifTime = tasks.filter(t=>["P2","P3"].includes(t.priority) && t.status==="READY").slice(0,3);
+  const aiWaiting = tasks.filter(t=>isAiOwner(t.owner) && t.status==="READY");
+  const blockedList = tasks.filter(t=>t.status==="BLOCKED");
+
+  document.getElementById('mustDo').innerHTML = mustDo.length ? mustDo.map(taskCardHtml).join('') : `<div class="empty-mini">Nic pilnego — dobry znak.</div>`;
+  document.getElementById('shouldDo').innerHTML = shouldDo.length ? shouldDo.map(taskCardHtml).join('') : `<div class="empty-mini">Pusto.</div>`;
+  document.getElementById('ifTime').innerHTML = ifTime.length ? ifTime.map(taskCardHtml).join('') : `<div class="empty-mini">Pusto.</div>`;
+  document.getElementById('aiWaitCount').textContent = `— ${aiWaiting.length}`;
+  document.getElementById('aiWaiting').innerHTML = aiWaiting.length ? aiWaiting.map(taskCardHtml).join('') : `<div class="empty-mini">AI nie ma nic w kolejce.</div>`;
+  document.getElementById('blockedCount').textContent = `— ${blockedList.length}`;
+  document.getElementById('myDayBlocked').innerHTML = blockedList.length ? blockedList.map(taskCardHtml).join('') : `<div class="empty-mini">Nic nie blokuje pracy.</div>`;
+}
+
+/* ============================================================
+   RENDER: PROJECTS
+   ============================================================ */
+function renderProjects(){
+  const wrap = document.getElementById('projectsFull');
+  if(!projects.length){
+    wrap.innerHTML = emptyState('📋','Nie masz jeszcze projektów','Dodaj pierwszy projekt, żeby zacząć zarządzać taskami i postępem klienta.','+ Nowy projekt','emptyNewProjectBtn2');
+    return;
+  }
+  wrap.innerHTML = projects.map(p=>{
+    const pTasks = tasks.filter(t=>t.project===p.id);
+    return `<div class="proj-mini" data-pid="${p.id}" style="cursor:default;">
+      <div class="name">${p.name}</div>
+      <div class="route"><div class="route-fill" style="width:${p.progress}%"></div><div class="route-marker" style="left:${p.progress}%;">📍</div></div>
+      <div class="row2"><span>${p.progress}%</span><span class="status-pill st-${p.status}">${p.status}</span></div>
+      <div class="row2"><span>Priority: ${p.priority}</span><span>Owner: ${p.owner}</span></div>
+      <div class="row2"><span>Deadline: ${p.deadline||'—'}</span><span>Revenue: ${p.revenue||'—'}</span></div>
+      <div class="next" style="margin-bottom:8px;">Next: <b>${p.nextAction||'—'}</b></div>
+      <div style="border-top:1px solid var(--line);margin-top:8px;padding-top:8px;">
+        ${pTasks.map(t=>`<div style="display:flex;gap:6px;align-items:center;font-size:11.5px;margin-bottom:4px;cursor:pointer;" class="proj-task" data-id="${t.id}">
+          <span style="color:${t.status==='DONE'?'var(--sage)':'var(--ink-faint)'}">${t.status==='DONE'?'☑':'☐'}</span>
+          <span style="${t.status==='DONE'?'text-decoration:line-through;color:var(--ink-faint);':''}">${t.title}</span>
+        </div>`).join('') || '<div class="empty-mini" style="padding:4px 0;">Brak tasków — dodaj z Backlogu.</div>'}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+/* ============================================================
+   RENDER: BACKLOG
+   ============================================================ */
+function populatePhaseFilter(){
+  const phases = [...new Set(tasks.map(t=>t.phase).filter(Boolean))];
+  const sel = document.getElementById('fPhase');
+  sel.innerHTML = '<option value="">Faza: wszystkie</option>' + phases.map(p=>`<option>${p}</option>`).join('');
+}
+
+function renderBacklog(){
+  const search = document.getElementById('fSearch').value.toLowerCase();
+  const fp = document.getElementById('fPriority').value;
+  const fph = document.getElementById('fPhase').value;
+  const fot = document.getElementById('fOwnerType').value;
+  const fs = document.getElementById('fStatus').value;
+
+  if(!tasks.length){
+    document.getElementById('backlogCount').textContent = "0 / 0 zadań";
+    document.getElementById('backlogWrap').innerHTML = emptyState('🧱','Backlog jest pusty','Dodaj pierwszy task, żeby zaczął się pojawiać w Command Center, My Day i widokach klientów.','+ Nowy task','emptyNewTaskBtn');
+    return;
+  }
+
+  let filtered = tasks.filter(t=>{
+    if(search && !t.title.toLowerCase().includes(search) && !t.id.toLowerCase().includes(search)) return false;
+    if(fp && t.priority!==fp) return false;
+    if(fph && t.phase!==fph) return false;
+    if(fot && ownerType(t.owner)!==fot) return false;
+    if(fs && t.status!==fs) return false;
+    return true;
+  });
+
+  document.getElementById('backlogCount').textContent = `${filtered.length} / ${tasks.length} zadań`;
+  document.getElementById('backlogList').innerHTML = filtered.map(t=>`
+    <div class="backlog-row" data-id="${t.id}">
+      <span class="task-id" style="font-family:var(--font-mono);color:var(--ink-faint);">${t.id}</span>
+      <span>${t.title}</span>
+      <span><span class="badge badge-${t.priority.toLowerCase()}">${t.priority}</span></span>
+      <span><span class="status-pill st-${t.status}">${t.status}</span></span>
+      <span style="font-family:var(--font-mono);font-size:11.5px;">${ownerLabel(t.owner)}</span>
+      <span style="font-size:11.5px;color:var(--ink-dim);">${t.client ? clientName(t.client) : '—'}</span>
+      <span style="font-family:var(--font-mono);font-size:11px;color:var(--ink-faint);">${t.due||'—'}</span>
+    </div>`).join('') || `<div class="empty-mini" style="padding:20px 12px;">Brak zadań pasujących do filtrów.</div>`;
+}
+
+/* ============================================================
+   RENDER: CLIENTS
+   ============================================================ */
+function renderClientGrid(){
+  const grid = document.getElementById('clientGrid');
+  if(!clients.length){
+    grid.innerHTML = '';
+    document.getElementById('clientDetail').innerHTML = emptyState('👥','Nie masz jeszcze klientów','Dodaj pierwszego klienta, aby rozpocząć śledzenie jego projektów i kolejki zadań.','+ Nowy klient','emptyNewClientBtn');
+    return;
+  }
+  grid.innerHTML = clients.map(c=>{
+    const n = tasks.filter(t=>t.client===c.id && t.status!=="DONE").length;
+    return `<div class="roster-card ${selectedClientId===c.id?'selected':''}" data-cid="${c.id}">
+      <div class="emoji">🏢</div>
+      <div class="name">${c.name}</div>
+      <div class="role">${c.status}</div>
+      <div class="n">${n} <small>task${n===1?'':'ów'}</small></div>
+    </div>`;
+  }).join('') + `<div class="add-roster-card" id="addClientCard">+ Nowy klient</div>`;
+  renderClientDetail();
+}
+
+function renderClientDetail(){
+  const box = document.getElementById('clientDetail');
+  if(!clients.length) return;
+  if(!selectedClientId){ box.innerHTML = `<div class="empty-mini" style="margin-top:10px;">Wybierz klienta powyżej, żeby zobaczyć jego kolejkę zadań.</div>`; return; }
+  const c = clients.find(x=>x.id===selectedClientId);
+  if(!c){ box.innerHTML = ''; return; }
+  const cTasks = tasks.filter(t=>t.client===selectedClientId);
+  const grouped = ["ACTIVE","READY","WAITING","BLOCKED","BACKLOG","DONE"].map(st=>({
+    st, items: cTasks.filter(t=>t.status===st)
+  })).filter(g=>g.items.length);
+
+  box.innerHTML = `
+    <div style="background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:16px;">
+      <h3 style="font-family:var(--font-display);margin-bottom:10px;">🏢 ${c.name}</h3>
+      <div class="row2" style="font-family:var(--font-mono);font-size:11px;color:var(--ink-faint);display:flex;gap:18px;flex-wrap:wrap;">
+        <span>Status: <b style="color:var(--ink);">${c.status}</b></span>
+        <span>Owner: <b style="color:var(--ink);">${c.owner||'—'}</b></span>
+        <span>Revenue: <b style="color:var(--ink);">${c.revenue||'—'}</b></span>
+        <span>Last contact: <b style="color:var(--ink);">${c.lastContact||'—'}</b></span>
+      </div>
+      <div style="font-size:12px;color:var(--ink-dim);margin-top:10px;">Next action: <b style="color:var(--ink);">${c.nextAction||'—'}</b></div>
+      ${c.potential ? `<div style="font-size:12px;color:var(--ink-dim);margin-top:4px;">Potencjał: ${c.potential}</div>` : ''}
+    </div>
+    ${grouped.map(g=>`
+      <div style="margin:14px 0 6px 0;font-family:var(--font-mono);font-size:10.5px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.6px;">${g.st} — ${g.items.length}</div>
+      ${g.items.map(taskCardHtml).join('')}
+    `).join('') || `<div class="empty-mini">Brak zadań przypisanych do ${c.name}. Dodaj task i wskaż tego klienta.</div>`}
+  `;
+}
+
+/* ============================================================
+   RENDER: SALES
+   ============================================================ */
+function leadCardHtml(l){
+  return `<div class="lead-card" data-lid="${l.id}">
+    <div class="company">${l.company}</div>
+    <div class="contact">${l.contact||'—'}${l.icp ? ' · '+l.icp : ''}</div>
+    ${l.nextAction ? `<div class="na">Next: <b>${l.nextAction}</b>${l.nextActionDate ? ' · '+l.nextActionDate : ''}</div>` : ''}
+    ${l.value ? `<div class="value">💵 ${l.value}</div>` : ''}
+  </div>`;
+}
+
+function renderSales(){
+  const needsNa = leads.filter(l=>!l.nextAction && !["Won","Lost"].includes(l.status));
+  const naBox = document.getElementById('needsNaBlock');
+  naBox.innerHTML = needsNa.length ? `
+    <div class="needs-na">
+      <div class="h">❌ Wymaga Next Action — nie liczy się jako aktywny lead (${needsNa.length})</div>
+      ${needsNa.map(leadCardHtml).join('')}
+    </div>` : '';
+
+  const pipe = document.getElementById('pipeline');
+  if(!leads.length){
+    pipe.innerHTML = emptyState('💰','Pipeline jest pusty','Dodaj pierwszego leada — pamiętaj, że bez Next Action nie liczy się jako aktywny.','+ Nowy lead','emptyNewLeadBtn');
+    return;
+  }
+  pipe.innerHTML = PIPELINE_STAGES.map(stage=>{
+    const items = leads.filter(l=>l.status===stage && (l.nextAction || ["Won","Lost"].includes(stage)));
+    return `<div class="pipe-col">
+      <div class="pipe-col-head"><span>${stage}</span><span class="n">${items.length}</span></div>
+      ${items.map(leadCardHtml).join('') || '<div class="empty-mini" style="padding:6px 2px;">—</div>'}
+    </div>`;
+  }).join('');
+}
+
+/* ============================================================
+   RENDER: AI TEAM
+   ============================================================ */
+function renderAiGrid(){
+  document.getElementById('aiGrid').innerHTML = aiTeam.map(a=>{
+    const n = tasks.filter(t=>t.owner===a.id && t.status!=="DONE").length;
+    return `<div class="roster-card ${selectedAiId===a.id?'selected':''}" data-aid="${a.id}">
+      <div class="emoji">${a.emoji}</div>
+      <div class="name">${a.name}</div>
+      <div class="role">${a.role}</div>
+      <div class="n">${n} <small>task${n===1?'':'y'}</small></div>
+    </div>`;
+  }).join('');
+  renderAiDetail();
+}
+
+function renderAiDetail(){
+  const box = document.getElementById('aiDetail');
+  if(!selectedAiId){ box.innerHTML = `<div class="empty-mini" style="margin-top:10px;">Wybierz agenta powyżej, żeby zobaczyć jego kolejkę.</div>`; return; }
+  const a = aiTeam.find(x=>x.id===selectedAiId);
+  const aTasks = tasks.filter(t=>t.owner===selectedAiId);
+  const grouped = ["ACTIVE","READY","WAITING","BLOCKED","BACKLOG","DONE"].map(st=>({
+    st, items: aTasks.filter(t=>t.status===st)
+  })).filter(g=>g.items.length);
+
+  box.innerHTML = `<h3 style="font-family:var(--font-display);margin-bottom:4px;">${a.emoji} ${a.name} — ${a.role.toUpperCase()}</h3>
+    <div class="inline-warning">⚠️ Task AI nie może być DONE bez wypełnionego pola AI Output</div>
+    ${grouped.map(g=>`
+      <div style="margin:14px 0 6px 0;font-family:var(--font-mono);font-size:10.5px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.6px;">${g.st} — ${g.items.length}</div>
+      ${g.items.map(taskCardHtml).join('')}
+    `).join('') || `<div class="empty-mini">Brak zadań przypisanych do ${a.name}.</div>`}
+  `;
+}
+
+/* ============================================================
+   TASK MODAL
+   ============================================================ */
+function populateOwnerSelect(){
+  const sel = document.getElementById('mOwner');
+  sel.innerHTML = `<option value="me">👤 Me</option>` +
+    aiTeam.map(a=>`<option value="${a.id}">🤖 ${a.name} — ${a.role}</option>`).join('') +
+    `<option value="external">👥 External</option>`;
+}
+function populateProjectSelect(){
+  document.getElementById('mProject').innerHTML = `<option value="">— brak —</option>` + projects.map(p=>`<option value="${p.id}">${p.name}</option>`).join('');
+}
+function populateClientSelects(){
+  const opts = `<option value="">— brak —</option>` + clients.map(c=>`<option value="${c.id}">${c.name}</option>`).join('');
+  document.getElementById('mClient').innerHTML = opts;
+  document.getElementById('pClient').innerHTML = opts;
+}
+function populateLeadOwnerSelect(){
+  document.getElementById('lOwner').innerHTML = `<option value="me">👤 Me</option>` +
+    aiTeam.map(a=>`<option value="${a.id}">🤖 ${a.name} — ${a.role}</option>`).join('') +
+    `<option value="external">👥 External</option>`;
+}
+
+function openTaskModal(id){
+  const t = tasks.find(t=>t.id===id);
+  if(!t) return;
+  selectedTaskId = id;
+  populateProjectSelect(); populateClientSelects();
+  document.getElementById('mTaskId').textContent = t.id;
+  document.getElementById('mTaskTitleView').textContent = t.title;
+  document.getElementById('mTitle').value = t.title;
+  document.getElementById('mStatus').value = t.status;
+  document.getElementById('mPriority').value = t.priority;
+  document.getElementById('mOwner').value = t.owner;
+  document.getElementById('mDue').value = t.due||"";
+  document.getElementById('mClient').value = t.client || "";
+  document.getElementById('mProject').value = t.project || "";
+  document.getElementById('mPhase').value = t.phase || "Recovery";
+  document.getElementById('mNextAction').value = t.nextAction || "";
+  document.getElementById('mDescription').value = t.description || "";
+  document.getElementById('mAiOutput').value = t.aiOutput || "";
+  document.getElementById('modalWarning').innerHTML = "";
+  updateAiOutputVisibility();
+  document.getElementById('modalOverlay').classList.add('open');
+}
+function updateAiOutputVisibility(){
+  const owner = document.getElementById('mOwner').value;
+  document.getElementById('aiOutputField').style.display = isAiOwner(owner) ? 'block' : 'none';
+}
+function closeModal(){ document.getElementById('modalOverlay').classList.remove('open'); selectedTaskId = null; }
+
+function saveTaskFromModal(forceStatus){
+  const t = tasks.find(t=>t.id===selectedTaskId);
+  if(!t) return false;
+  const owner = document.getElementById('mOwner').value;
+  const status = forceStatus || document.getElementById('mStatus').value;
+  const aiOutput = document.getElementById('mAiOutput').value.trim();
+
+  if(status==="DONE" && isAiOwner(owner) && !aiOutput){
+    document.getElementById('modalWarning').innerHTML = `<div class="inline-warning">⚠️ To task AI — dodaj Output (link/plik/notatkę) zanim oznaczysz DONE.</div>`;
+    return false;
+  }
+
+  t.title = document.getElementById('mTitle').value;
+  t.status = status;
+  t.priority = document.getElementById('mPriority').value;
+  t.owner = owner;
+  t.due = document.getElementById('mDue').value;
+  t.client = document.getElementById('mClient').value;
+  t.project = document.getElementById('mProject').value;
+  t.phase = document.getElementById('mPhase').value;
+  t.nextAction = document.getElementById('mNextAction').value;
+  t.description = document.getElementById('mDescription').value;
+  t.aiOutput = aiOutput;
+  return true;
+}
+
+/* ============================================================
+   PROJECT MODAL
+   ============================================================ */
+function openProjectModal(){
+  populateClientSelects();
+  document.getElementById('pName').value = "";
+  document.getElementById('pStatus').value = "ACTIVE";
+  document.getElementById('pPriority').value = "P1";
+  document.getElementById('pClient').value = "";
+  document.getElementById('pDeadline').value = "";
+  document.getElementById('pRevenue').value = "";
+  document.getElementById('pOwner').value = "Me";
+  document.getElementById('pNextAction').value = "";
+  document.getElementById('projModalOverlay').classList.add('open');
+}
+function closeProjectModal(){ document.getElementById('projModalOverlay').classList.remove('open'); }
+
+/* ============================================================
+   CLIENT MODAL
+   ============================================================ */
+function openClientModal(){
+  document.getElementById('cName').value = "";
+  document.getElementById('cStatus').value = "ACTIVE";
+  document.getElementById('cOwner').value = "Me";
+  document.getElementById('cRevenue').value = "";
+  document.getElementById('cLastContact').value = "";
+  document.getElementById('cNextAction').value = "";
+  document.getElementById('cPotential').value = "";
+  document.getElementById('clientModalOverlay').classList.add('open');
+}
+function closeClientModal(){ document.getElementById('clientModalOverlay').classList.remove('open'); }
+
+/* ============================================================
+   LEAD MODAL
+   ============================================================ */
+function openLeadModal(id){
+  populateLeadOwnerSelect();
+  editingLeadId = id || null;
+  const l = id ? leads.find(x=>x.id===id) : null;
+  document.getElementById('lModalTitle').textContent = l ? l.company : "Nowy lead";
+  document.getElementById('lLeadId').textContent = l ? l.id : "LEAD";
+  document.getElementById('lCompany').value = l ? l.company : "";
+  document.getElementById('lContact').value = l ? l.contact : "";
+  document.getElementById('lIcp').value = l ? l.icp : "";
+  document.getElementById('lSource').value = l ? l.source : "";
+  document.getElementById('lPain').value = l ? l.pain : "";
+  document.getElementById('lOwner').value = l ? l.owner : "me";
+  document.getElementById('lStatus').value = l ? l.status : "Lead";
+  document.getElementById('lNextAction').value = l ? l.nextAction : "";
+  document.getElementById('lNextActionDate').value = l ? l.nextActionDate : "";
+  document.getElementById('lValue').value = l ? l.value : "";
+  document.getElementById('btnDeleteLead').style.display = l ? 'inline-block' : 'none';
+  document.getElementById('leadModalOverlay').classList.add('open');
+}
+function closeLeadModal(){ document.getElementById('leadModalOverlay').classList.remove('open'); editingLeadId = null; }
+
+function refreshAll(){
+  renderCommand();
+  renderMyDay();
+  renderProjects();
+  populatePhaseFilter();
+  renderBacklog();
+  renderClientGrid();
+  renderSales();
+  renderAiGrid();
+}
+
+/* ============================================================
+   EVENTS — navigation
+   ============================================================ */
+document.querySelectorAll('.nav-item[data-view]').forEach(item=>{
+  item.addEventListener('click', ()=>{
+    document.querySelectorAll('.nav-item').forEach(i=>i.classList.remove('active'));
+    item.classList.add('active');
+    const view = item.dataset.view;
+    document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+    document.getElementById('view-'+view).classList.add('active');
+    const titles = {command:"Command Center", myday:"My Day", projects:"Projects", backlog:"Backlog", clients:"Clients", sales:"Sales", ai:"AI Team"};
+    const subs = {
+      command:"25.08.2026 · poniedziałek",
+      myday:"To, co naprawdę trzeba dziś zrobić — nic więcej",
+      projects:"Zarządzasz projektami, nie pojedynczymi taskami",
+      backlog:"Cały master backlog z filtrami",
+      clients:"Kolejka zadań każdego klienta — analogicznie do AI Team",
+      sales:"Pipeline: Lead → Qualified → Contacted → Replied → Call → Proposal → Won/Lost",
+      ai:"Kolejka pracy każdego agenta AI"
+    };
+    document.getElementById('viewTitle').textContent = titles[view];
+    document.getElementById('viewSub').textContent = subs[view];
+  });
+});
+
+/* ============================================================
+   EVENTS — clicks (delegated)
+   ============================================================ */
+document.addEventListener('click', (e)=>{
+
+  // empty-state CTA buttons
+  if(e.target.id==='emptyNewProjectBtn1' || e.target.id==='emptyNewProjectBtn2'){ openProjectModal(); return; }
+  if(e.target.id==='emptyNewClientBtn' || e.target.id==='addClientCard'){ openClientModal(); return; }
+  if(e.target.id==='emptyNewTaskBtn'){ createNewTask(); return; }
+  if(e.target.id==='emptyNewLeadBtn'){ openLeadModal(null); return; }
+
+  const taskEl = e.target.closest('.task, .backlog-row, .proj-task');
+  if(taskEl && taskEl.dataset.id){ openTaskModal(taskEl.dataset.id); return; }
+
+  const projEl = e.target.closest('.proj-mini[data-pid]');
+  if(projEl && projEl.style.cursor!=='default'){
+    document.querySelector('.nav-item[data-view="projects"]').click();
+    return;
+  }
+
+  const aiEl = e.target.closest('.roster-card[data-aid]');
+  if(aiEl){ selectedAiId = aiEl.dataset.aid; renderAiGrid(); return; }
+
+  const clientEl = e.target.closest('.roster-card[data-cid]');
+  if(clientEl){ selectedClientId = clientEl.dataset.cid; renderClientGrid(); return; }
+
+  const leadEl = e.target.closest('.lead-card');
+  if(leadEl){ openLeadModal(leadEl.dataset.lid); return; }
+
+  const checkEl = e.target.closest('.task-check');
+  if(checkEl){
+    e.stopPropagation();
+    const id = checkEl.closest('.task').dataset.id;
+    const t = tasks.find(t=>t.id===id);
+    if(t){
+      if(isAiOwner(t.owner) && !t.aiOutput){ openTaskModal(id); toast('Task AI wymaga Output przed DONE'); return; }
+      t.status = "DONE";
+      toast(`${id} → DONE`);
+      refreshAll();
+    }
+    return;
+  }
+});
+
+/* ============================================================
+   EVENTS — task modal
+   ============================================================ */
+document.getElementById('modalClose').addEventListener('click', closeModal);
+document.getElementById('modalOverlay').addEventListener('click', (e)=>{ if(e.target.id==='modalOverlay') closeModal(); });
+document.getElementById('mOwner').addEventListener('change', updateAiOutputVisibility);
+
+document.getElementById('btnSave').addEventListener('click', ()=>{
+  if(saveTaskFromModal()){ toast('Zapisano'); refreshAll(); closeModal(); }
+});
+document.getElementById('btnMarkDone').addEventListener('click', ()=>{
+  if(saveTaskFromModal("DONE")){ toast(`${selectedTaskId} → DONE`); refreshAll(); closeModal(); }
+});
+document.getElementById('btnDelete').addEventListener('click', ()=>{
+  tasks = tasks.filter(t=>t.id!==selectedTaskId);
+  toast('Task usunięty'); refreshAll(); closeModal();
+});
+
+function createNewTask(){
+  const id = nextId("NEW","task");
+  tasks.unshift({id, title:"Nowy task", status:"BACKLOG", priority:"P2", owner:"me", client:"", project:"", phase:"Recovery", nextAction:"", due:"", today:false, description:"", aiOutput:""});
+  refreshAll();
+  openTaskModal(id);
+}
+document.getElementById('btnNewTask').addEventListener('click', createNewTask);
+
+/* ============================================================
+   EVENTS — project modal
+   ============================================================ */
+document.getElementById('btnNewProject').addEventListener('click', openProjectModal);
+document.getElementById('projModalClose').addEventListener('click', closeProjectModal);
+document.getElementById('projModalOverlay').addEventListener('click',(e)=>{ if(e.target.id==='projModalOverlay') closeProjectModal(); });
+document.getElementById('btnSaveProject').addEventListener('click', ()=>{
+  const name = document.getElementById('pName').value.trim();
+  if(!name){ toast('Podaj nazwę projektu'); return; }
+  const id = nextId("PRJ","project");
+  projects.push({
+    id, name,
+    status: document.getElementById('pStatus').value,
+    priority: document.getElementById('pPriority').value,
+    client: document.getElementById('pClient').value,
+    deadline: document.getElementById('pDeadline').value,
+    revenue: document.getElementById('pRevenue').value,
+    owner: document.getElementById('pOwner').value || "Me",
+    nextAction: document.getElementById('pNextAction').value,
+    progress: 0,
+  });
+  toast('Projekt dodany');
+  refreshAll();
+  closeProjectModal();
+});
+
+/* ============================================================
+   EVENTS — client modal
+   ============================================================ */
+document.getElementById('clientModalClose').addEventListener('click', closeClientModal);
+document.getElementById('clientModalOverlay').addEventListener('click',(e)=>{ if(e.target.id==='clientModalOverlay') closeClientModal(); });
+document.getElementById('btnSaveClient').addEventListener('click', ()=>{
+  const name = document.getElementById('cName').value.trim();
+  if(!name){ toast('Podaj nazwę klienta'); return; }
+  const id = nextId("CLI","client");
+  clients.push({
+    id, name,
+    status: document.getElementById('cStatus').value,
+    owner: document.getElementById('cOwner').value || "Me",
+    revenue: document.getElementById('cRevenue').value,
+    lastContact: document.getElementById('cLastContact').value,
+    nextAction: document.getElementById('cNextAction').value,
+    potential: document.getElementById('cPotential').value,
+  });
+  selectedClientId = id;
+  toast('Klient dodany');
+  refreshAll();
+  closeClientModal();
+});
+
+/* ============================================================
+   EVENTS — sales / lead modal
+   ============================================================ */
+document.getElementById('btnNewLead').addEventListener('click', ()=>openLeadModal(null));
+document.getElementById('leadModalClose').addEventListener('click', closeLeadModal);
+document.getElementById('leadModalOverlay').addEventListener('click',(e)=>{ if(e.target.id==='leadModalOverlay') closeLeadModal(); });
+document.getElementById('btnSaveLead').addEventListener('click', ()=>{
+  const company = document.getElementById('lCompany').value.trim();
+  if(!company){ toast('Podaj nazwę firmy'); return; }
+  const data = {
+    company,
+    contact: document.getElementById('lContact').value,
+    icp: document.getElementById('lIcp').value,
+    source: document.getElementById('lSource').value,
+    pain: document.getElementById('lPain').value,
+    owner: document.getElementById('lOwner').value,
+    status: document.getElementById('lStatus').value,
+    nextAction: document.getElementById('lNextAction').value,
+    nextActionDate: document.getElementById('lNextActionDate').value,
+    value: document.getElementById('lValue').value,
+  };
+  if(editingLeadId){
+    const l = leads.find(x=>x.id===editingLeadId);
+    Object.assign(l, data);
+    toast('Lead zaktualizowany');
+  } else {
+    const id = nextId("LEAD","lead");
+    leads.push({id, ...data});
+    toast('Lead dodany');
+  }
+  refreshAll();
+  closeLeadModal();
+});
+document.getElementById('btnDeleteLead').addEventListener('click', ()=>{
+  leads = leads.filter(l=>l.id!==editingLeadId);
+  toast('Lead usunięty');
+  refreshAll();
+  closeLeadModal();
+});
+
+/* ============================================================
+   EVENTS — backlog filters
+   ============================================================ */
+['fSearch','fPriority','fPhase','fOwnerType','fStatus'].forEach(id=>{
+  const el = document.getElementById(id);
+  el.addEventListener('input', renderBacklog);
+  el.addEventListener('change', renderBacklog);
+});
+
+/* ============================================================
+   INIT
+   ============================================================ */
+populateOwnerSelect();
+populateProjectSelect();
+populateClientSelects();
+populateLeadOwnerSelect();
+refreshAll();
+</script>
+</body>
+</html>
